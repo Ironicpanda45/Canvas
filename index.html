@@ -10,54 +10,29 @@
 
 <body>
     <div id="controles">
-        <h3>Seleccionar Figura:</h3>
-        <button id="btn-cuadrado">Cuadrado</button>
-        <button id="btn-circulo">Círculo</button>
-        <button id="btn-linea">Línea</button>
-        <button id="btn-estrella">Estrella 4 Puntas</button>
-
-
+        <h3>Seleccionar figura:</h3> <button id="btn-cuadrado">Cuadrado</button> <button
+            id="btn-circulo">Círculo</button> <button id="btn-linea">Línea</button> <button id="btn-estrella">Estrella 4
+            puntas</button>
         <hr>
-
-        <h3>Propiedades del Dibujo:</h3>
-        <label for="color-relleno">Relleno:</label>
-        <input type="color" id="color-relleno" value="#ff0000">
-
-        <label for="color-linea">Línea:</label>
-        <input type="color" id="color-linea" value="#000000">
-
-        <label for="grosor-linea">Grosor de Línea:</label>
-        <input type="number" id="grosor-linea" value="5" min="1" max="50">
+        <h3>Propiedades del Dibujo:</h3> <label for="color-relleno">Relleno:</label> <input type="color"
+            id="color-relleno" value="#ff0000"> <label for="color-linea">Línea:</label> <input type="color"
+            id="color-linea" value="#000000"> <label for="grosor-linea">Grosor:</label> <input type="number"
+            id="grosor-linea" value="5" min="1" max="50">
         <hr>
-
-        <h3>Herramientas Especiales:</h3>
-        <button id="btn-pincel">Pincel</button>
-        <button id="btn-borrador">Borrador de Sección</button>
-
+        <h3>Herramientas especiales:</h3> <button id="btn-pincel">Pincel</button> <button id="btn-borrador">Borrador</button>
         <hr>
-
-        <h3>Opciones de Lienzo:</h3>
-        <button id="btn-borrar">Borrar Todo</button>
-
+        <h3>Opciones de lienzo:</h3> <button id="btn-borrar">Borrar todo</button> <button
+            id="btn-deshacer">Deshacer</button>
         <hr>
-
         <h3>Opciones de Dibujo:</h3>
-        <div>
-            <input type="checkbox" id="con-relleno" checked>
-            <label for="con-relleno">Con Relleno</label><br>
-        </div>
-        <div> <input type="checkbox" id="con-linea" checked>
-            <label for="con-linea">Con Línea</label>
-        </div>
-
+        <div> <input type="checkbox" id="con-relleno" checked> <label for="con-relleno">Con relleno</label><br> </div>
+        <div> <input type="checkbox" id="con-linea" checked> <label for="con-linea">Con línea</label> </div>
         <hr>
-        <h3>Cargar Imagen:</h3>
-        <input type="file" id="input-imagen" accept="image/*">
-        <img id="display-imagen" src="" alt="Imagen cargada" style="display: none;">
-    </div>
-
-    <canvas class="canvas" id="canvas" width="800" height="800"></canvas>
-
+        <h3>Cargar imagen:</h3> <input type="file" id="input-imagen" accept="image/*"> <button
+            id="btn-dibujar-imagen">Dibujar imagen</button>
+            <img id="display-imagen" src="" alt="Imagen cargada"
+            style="display: none;"> <img id="imagen-para-dibujar" src="" style="display: none;">
+    </div> <canvas class="canvas" id="canvas" width="800" height="800"></canvas>
 </body>
 <script type="module" src="js/canvas.js"></script>
 

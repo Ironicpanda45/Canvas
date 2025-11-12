@@ -26,4 +26,6 @@ body {
 #canvas {
     border: black 2px solid;
     margin: 20px;
+    width: 800px;
+    height: 800px;
 }
